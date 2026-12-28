@@ -9,11 +9,12 @@ no network requests.
 | File | Use |
 |---|---|
 | `BulkImageResizer-1.0.0-setup-x64.exe` | Per-user installer (no admin rights needed). |
+| `BulkImageResizer-1.0.0-setup-x64-offline.exe` | Same installer with the WebView2 runtime inside (about 290 MB). For PCs without internet. |
 | `BulkImageResizer-1.0.0-portable-x64.zip` | Unzip anywhere and run `bulk-image-resizer.exe`. Keep `WebView2Loader.dll` next to it. |
 
 Requirements: 64-bit Windows 10 or 11 with the Microsoft Edge **WebView2
 runtime**. It ships with Windows 11 and current Windows 10. If it is missing, the
-installer downloads it, which is the one step that needs internet.
+small installer downloads it; the offline installer includes it.
 
 The binaries are **not code-signed**, so SmartScreen shows "Windows protected
 your PC". Choose *More info* then *Run anyway*, or sign them with your own
