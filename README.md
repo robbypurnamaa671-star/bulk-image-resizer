@@ -8,7 +8,7 @@ no network requests.
 
 | File | Use |
 |---|---|
-| `Bulk Image Resizer_1.0.0_x64-setup.exe` | Per-user installer (no admin rights needed). |
+| `BulkImageResizer-1.0.0-setup-x64.exe` | Per-user installer (no admin rights needed). |
 | `BulkImageResizer-1.0.0-portable-x64.zip` | Unzip anywhere and run `bulk-image-resizer.exe`. Keep `WebView2Loader.dll` next to it. |
 
 Requirements: 64-bit Windows 10 or 11 with the Microsoft Edge **WebView2
